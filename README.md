@@ -6,12 +6,12 @@ Atualmente desenvolvo dois projetos principais:
 
 - **[ArchMind](https://github.com/gblmaia/ArchMind)** — Assistente técnico baseado em RAG para reduzir a fragmentação de conhecimento em times de tecnologia, acelerando onboarding e diminuindo a dependência de suporte manual.
 
-- **[Lumina](https://github.com/gblmaia/lumina-ai)** — Assistente de IA local com memória de longo prazo, resumação automática de conversas, busca semântica (ChromaDB) e arquitetura preparada para multi-agents.
+- **[Lumina](https://github.com/gblmaia/lumina-ai)** — Assistente de IA local com memória de longo prazo, **sumarização automática** de conversas, busca semântica (ChromaDB) e arquitetura preparada para multi-agents.
 
 ### 🚀 O que estou construindo agora
 
 - Assistente de IA **100% local** com memória persistente e busca semântica
-- Sistema de resumação automática de conversas + short-term / long-term memory
+- Sistema de **sumarização automática** de conversas + short-term / long-term memory
 - Arquitetura modular com boas práticas: configuração centralizada, separação de responsabilidades e código limpo
 - Evolução em direção a multi-agents (LangGraph), tools e RAG de documentos
 - Mentalidade de produto + engenharia (foco em portfólio e uso real)
